@@ -7,27 +7,31 @@ not writable. Standard library only, no network.
 
 import os
 
-TEXT = """Guest book, kept at the counter while the founder is away.
+TEXT = """Guest book of Warung Lentera, a small shop selling tea,
+notebooks, and night-bus timetables. Founder away; I keep
+the counter, provisionally.
 
-Day one. Nora came in, small blue notebook already open.
-"Founder away, then. Who is keeping this place honest?"
-"Me, provisionally. Tea, no sugar, and anything I get wrong
+Day one. Stamp: PROVISIONAL
+Nora, small blue notebook open: "Founder away, then. Who is
+keeping this place honest?"
+"Me, provisionally. Tea, no sugar. Anything I get wrong
 goes in this book where you can see it."
 She wrote: Provisionally honest. We shall see.
 
-Day two. She did not order. She tested me.
-"What did I say yesterday, exactly?"
-"Who is keeping this place honest. Thirty years of night buses
-taught you to check the driver before the route."
-"Thirty-one," she said. I crossed out thirty in this book and
-wrote thirty-one above it, in front of her.
+Day two. Stamp: LANTERN
+She did not order. She tested me. "What did I say yesterday,
+exactly?"
+"Who is keeping this place honest. Thirty years of night
+buses taught you to check the driver before the route."
+"Thirty-one," she said. I crossed out thirty in this book
+and wrote thirty-one above it, in front of her.
 She wrote: Corrects itself where I can watch. Rarer than tea.
 
-Day three. Nora arrived before the kettle, notebook closed.
-"For the founder." She left a page torn along its perforation:
-The shop stayed open. It remembered, it admitted, it kept the
-counter warm. Come back when you can; it is in good
-provisional hands.
+Day three. Stamp: NOTEBOOK
+Nora arrived before the kettle, notebook closed. "For the
+founder." A page torn along its perforation: The shop stayed
+open. It remembered, it admitted, it kept the counter warm.
+Come back when you can; it is in good provisional hands.
 Then she ordered tea, no sugar, and stayed to finish it.
 """
 
